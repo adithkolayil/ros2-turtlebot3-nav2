@@ -99,9 +99,6 @@ The following functionalities were successfully demonstrated:
 - Create a custom Gazebo world.
 - Explore ROS 2 launch files and parameter configuration.
 
-## 11. Author
-
-Developed as a robotics software internship assignment.
 
 ---
 
